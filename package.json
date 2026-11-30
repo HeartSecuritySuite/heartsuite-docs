@@ -58,7 +58,7 @@
     "cross-env": "^10.1.0",
     "hugo-extended": "0.155.3",
     "postcss-cli": "^11.0.1",
-    "rtlcss": "^4.3.0"
+    "rtlcss": "^4.4.0"
   },
   "optionalDependencies": {
     "npm-check-updates": "^19.3.2",
